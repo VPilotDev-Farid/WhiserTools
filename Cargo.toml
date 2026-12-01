@@ -1,0 +1,9 @@
+[package]
+name = "whiser"
+version = "0.1.0"
+edition = "2021"
+description = "A clear, conservative script error scanner"
+
+[[bin]]
+name = "whiser"
+path = "src/main.rs"
